@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes neonGlow {
+  0% { filter: drop-shadow(0 0 5px #9333ea); }
+  50% { filter: drop-shadow(0 0 12px #e11d48); }
+  100% { filter: drop-shadow(0 0 5px #3b82f6); }
+}
+
+@layer utilities {
+  .drop-shadow-neon {
+    filter: drop-shadow(0 0 5px #ff2d95)
+            drop-shadow(0 0 10px #b03bff)
+            drop-shadow(0 0 20px #ff2d95);
+  }
+
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.9; transform: scale(1.05); }
+  }
+
+  .animate-pulse-slow {
+    animation: pulse-slow 4s infinite ease-in-out;
+  }
+}
