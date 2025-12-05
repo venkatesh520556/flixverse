@@ -1,16 +1,23 @@
-# React + Vite
+FlixVerse
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern movie discovery web application inspired by Netflix and IMDb. Built using React, TailwindCSS, and TMDB API, FlixVerse allows users to browse trending, popular, top-rated, and genre-based movies with infinite scrolling, real-time search, detailed movie modals, cast information, and trailer viewing.
+Features
+Fully responsive UI inspired by Netflix
+Autoplay hero carousel with backgrounds and fade transitions
+Movie categories: Trending, Popular, Top Rated, Action, Comedy
+Infinite scrolling for all movie rows
+Real-time search with instant results
+Detailed movie modal with overview, cast list, and IMDb-style rating badge
+Embedded trailer link (YouTube)
+Clean component-based structure
+Powered by TMDB API for live movie data
 
-Currently, two official plugins are available:
+Tech Stack
+Frontend:
+React (Vite)
+TailwindCSS
+Axios
+React hooks (useState, useEffect)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+API:
+TMDB API (The Movie Database)
